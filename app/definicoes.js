@@ -42,16 +42,22 @@ function renderDefinicoes() {
   }).join(' ');
   return '<p class="eyebrow">Definições</p><h1>Definições</h1>' +
     '<p class="lede">Estado do PHP e da base SQLite, migrações, sincronização dos dados do guia e atualização dos ficheiros.</p>' +
-    '<h3>Versão e conteúdo</h3>' +
-    '<ul class="p-lista">' +
-      '<li><b>Versão deste guia (artefato):</b> ' + GUIA_VERSAO + '</li>' +
-      '<li><b>Conteúdo em uso:</b> ' + definicoesOrigemTexto() + '</li>' +
-    '</ul>' +
-    '<h3>Tamanho da letra</h3>' +
-    '<p class="note">Reduz a app inteira. Fica guardado neste aparelho.</p>' +
-    '<div class="controles">' + botoes + '</div>' +
+    definicoesBarraSeparadores() +
     '<div id="def-msg" aria-live="polite"></div>' +
-    '<div id="def-corpo"><p class="note">A verificar…</p></div>';
+    definicoesAbrirPainel('geral') +
+      '<h3>Versão e conteúdo</h3>' +
+      '<ul class="p-lista">' +
+        '<li><b>Versão deste guia (artefato):</b> ' + GUIA_VERSAO + '</li>' +
+        '<li><b>Conteúdo em uso:</b> ' + definicoesOrigemTexto() + '</li>' +
+      '</ul>' +
+      '<h3>Tamanho da letra</h3>' +
+      '<p class="note">Reduz a app inteira. Fica guardado neste aparelho.</p>' +
+      '<div class="controles">' + botoes + '</div>' +
+    definicoesFecharPainel() +
+    definicoesAbrirPainel('instalacao') +
+      '<div id="pwa-instalacao"></div>' +
+    definicoesFecharPainel() +
+    '<div id="def-corpo">' + definicoesAbrirPainel('servidor') + '<p class="note">A verificar…</p>' + definicoesFecharPainel() + '</div>';
 }
 
 function definicoesMensagem(texto, tipo) {
@@ -71,9 +77,12 @@ async function definicoesPedir(form) {
 
 function definicoesSemPhp() {
   var corpo = document.getElementById('def-corpo');
-  if (corpo) corpo.innerHTML = '<div class="warn"><p class="warn-label">Sem PHP</p>' +
+  var aviso = '<div class="warn"><p class="warn-label">Sem PHP</p>' +
     '<p>Esta página só funciona com o guia a correr no PHP deste computador (por exemplo, 127.0.0.1:8080, na pasta app/). ' +
     'Aqui, no artefato, não há servidor nem base SQLite. Os dados continuam a ficar neste aparelho.</p></div>';
+  if (corpo) corpo.innerHTML = ['servidor', 'base', 'temas', 'zip'].map(function (id) {
+    return definicoesAbrirPainel(id) + aviso + definicoesFecharPainel();
+  }).join('');
 }
 
 function definicoesSim(v) { return v ? 'sim' : 'não'; }
@@ -108,6 +117,42 @@ function definicoesBlocoServidor(s, p) {
     '<p class="note">Sem pdftotext não se leem PDF. Sem curl não há links. Sem DOM não se leem EPUB. Sem ZIP não se atualiza com o ZIP.</p>';
 }
 
+/* Separadores da página: o conteúdo fica dividido em painéis. Lembra-se o separador aberto, também depois de uma ação. */
+var DEF_SEPARADORES = [
+  ['geral', 'Geral'],
+  ['servidor', 'Servidor e estado'],
+  ['base', 'Base de dados'],
+  ['temas', 'Exportar e temas'],
+  ['zip', 'Atualizar com ZIP'],
+  ['instalacao', 'Instalação como app']
+];
+var DEF_SEPARADOR = 'geral';
+
+function definicoesBarraSeparadores() {
+  return '<div class="controles def-separadores" role="tablist" aria-label="Secções das definições">' +
+    DEF_SEPARADORES.map(function (s) {
+      return '<button type="button" class="chip" role="tab" data-def-tab="' + s[0] + '" aria-pressed="' + (s[0] === DEF_SEPARADOR) + '">' + s[1] + '</button>';
+    }).join(' ') + '</div>';
+}
+
+function definicoesAbrirPainel(id) {
+  return '<section role="tabpanel" data-def-painel="' + id + '"' + (id === DEF_SEPARADOR ? '' : ' hidden') + '>';
+}
+
+function definicoesFecharPainel() {
+  return '</section>';
+}
+
+function definicoesEscolherSeparador(id) {
+  DEF_SEPARADOR = id;
+  document.querySelectorAll('[data-def-tab]').forEach(function (b) {
+    b.setAttribute('aria-pressed', b.getAttribute('data-def-tab') === id ? 'true' : 'false');
+  });
+  document.querySelectorAll('[data-def-painel]').forEach(function (p) {
+    p.hidden = p.getAttribute('data-def-painel') !== id;
+  });
+}
+
 function definicoesDesenhar(e) {
   var corpo = document.getElementById('def-corpo');
   if (!corpo) return;
@@ -120,12 +165,14 @@ function definicoesDesenhar(e) {
       '</td><td>' + (d.versao_json == null ? '–' : d.versao_json) + '</td><td>' + ((d.sincronizado && d.sincronizado.versao_artefato != null) ? d.sincronizado.versao_artefato : '–') + '</td><td>' + escAttr(sinc) + '</td></tr>';
   }).join('');
   corpo.innerHTML =
+    definicoesAbrirPainel('servidor') +
     '<h3>Estado</h3>' +
     '<ul class="p-lista">' +
       '<li class="p-tranquilo"><b>PHP:</b> ' + escAttr(p.versao || '?') + ' em execução.</li>' +
       '<li><b>Base ' + escAttr(b.caminho || '') + ':</b> ' + (b.existe ? 'existe (' + Math.round((b.tamanho || 0) / 1024) + ' KB)' : '<strong>ainda não existe</strong>, cria-se ao migrar') + '</li>' +
     '</ul>' +
     definicoesBlocoServidor(e.servidor || {}, p) +
+    definicoesFecharPainel() + definicoesAbrirPainel('base') +
     '<h3>Migrações</h3>' +
     '<p>Aplicadas: ' + (m.aplicadas.length ? escAttr(m.aplicadas.join(', ')) : 'nenhuma') + '.</p>' +
     '<p>Pendentes: ' + (m.pendentes.length ? '<strong>' + escAttr(m.pendentes.join(', ')) + '</strong>' : 'nenhuma') + '.</p>' +
@@ -134,16 +181,19 @@ function definicoesDesenhar(e) {
     '<p class="note">Substitui o conteúdo das tabelas pelo que está nos ficheiros bd/*.json. Não mexe nos dados das Pessoas, do Estoque nem das Listas.</p>' +
     '<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:15px"><thead><tr><th>Dataset</th><th>Ficheiro</th><th>Versão</th><th>Versão do guia</th><th>Última sincronização</th></tr></thead><tbody>' + linhas + '</tbody></table></div>' +
     '<div class="controles"><button type="button" class="chip" data-def-acao="sincronizar"' + (ok ? '' : ' disabled') + '>Sincronizar JSON para SQLite</button></div>' +
+    definicoesFecharPainel() + definicoesAbrirPainel('temas') +
     '<h3>Exportar conhecimento</h3>' +
     '<p class="note">Descarrega um JSON com o conteúdo do guia (fontes, alimentos, plantas, evidências, operação e índice) e os temas que importou. Não inclui Pessoas, Estoque, Listas, luz nem Alquimia.</p>' +
     '<div class="controles">' + (ok ? '<a class="chip" href="definicoes.php?exportar=1" download>Exportar conhecimento (JSON)</a>' : '<span class="note">Precisa do PHP deste computador.</span>') + '</div>' +
     '<h3>Temas que importou</h3>' +
     '<p class="note">Apaga todos os temas criados e importados no Kit. Não mexe nos JSON do guia, nas Pessoas, no Estoque nem nas Listas.</p>' +
     '<div class="controles"><button type="button" class="chip" data-def-acao="apagar-temas"' + (ok ? '' : ' disabled') + '>Apagar temas importados</button></div>' +
+    definicoesFecharPainel() + definicoesAbrirPainel('zip') +
     '<h3>Atualizar ficheiros com o ZIP</h3>' +
     '<p class="note">Escolha o ZIP exportado do guia (pasta «Felix Survival Guide»). Os ficheiros de app/ são substituídos. A base de dados não é alterada. Não há cópia de segurança.</p>' +
     '<div class="controles"><input type="file" id="def-zip" accept=".zip,application/zip"> ' +
-    '<button type="button" class="chip" data-def-acao="upload">Atualizar com o ZIP</button></div>';
+    '<button type="button" class="chip" data-def-acao="upload">Atualizar com o ZIP</button></div>' +
+    definicoesFecharPainel();
 }
 
 async function definicoesCarregar() {
@@ -314,6 +364,8 @@ async function definicoesAcao(acao) {
 document.addEventListener('click', function (e) {
   var t = e.target;
   if (!t || !t.closest) return;
+  var sep = t.closest('[data-def-tab]');
+  if (sep) { definicoesEscolherSeparador(sep.getAttribute('data-def-tab')); return; }
   var f = t.closest('[data-def-fonte]');
   if (f) { definicoesEscolherFonte(f.getAttribute('data-def-fonte')); return; }
   var b = t.closest('[data-def-acao]');

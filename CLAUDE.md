@@ -21,6 +21,7 @@ Este guia serve para uma LLM (ou um assistente de código) trabalhar neste repos
 FelixSurvivalGuide/
 ├── index.html              # Redireciona para app/index.html
 ├── CLAUDE.md               # Este guia
+├── GUIA_TOPICOS.md         # Como acrescentar temas e tópicos (passo a passo)
 ├── database/               # Base SQLite (criada automaticamente: guia.sqlite)
 └── app/
     ├── index.html          # App principal (single-page, ~132 KB)
@@ -94,6 +95,8 @@ A app é uma single-page em `app/index.html`. Os módulos são carregados como s
 | `ilustracoes.js` | Ilustrações das fichas (SVG e fotos com licença confirmada). `aplicarIlustracoes()` corre no `index.html`, depois de `reorganizarCategorias()` |
 | `orfas.js` | Fichas sem subsecção, ligadas a subsecções existentes |
 | `revisao.js` | Revisão das fichas (fusões, correções, fontes). Ficheiro gerado: não editar à mão |
+
+**Acrescentar temas ou tópicos:** seguir o [GUIA_TOPICOS.md](GUIA_TOPICOS.md) (caminhos A, B e C, com checklist de verificação).
 
 **Testar lógica sem browser:** alguns módulos expõem funções "sem DOM" (ex. `rotas.js`: `rotaKmLinhaReta`, `rotaDecodificar`). São as mais fáceis de testar; ver exemplo na secção 10. Para testar no browser, carregar os scripts via DevTools.
 

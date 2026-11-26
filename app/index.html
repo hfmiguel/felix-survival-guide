@@ -318,6 +318,25 @@ footer p { color: var(--muted); }
 .ap-par.feito { opacity: .35; }
 .ap-rodape { position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 12px; justify-content: space-between; align-items: center; padding: 14px 16px calc(14px + env(safe-area-inset-bottom, 0px)); background: var(--bg); border-top: 2px solid var(--ink); z-index: 40; }
 body.ap-em-licao .tabs { display: none; }
+
+/* Responsivo: telemóvel como app (barra inferior, alvos de toque grandes); PC com a largura do ecrã */
+body { overscroll-behavior-y: none; }
+button, a, .chip { touch-action: manipulation; }
+@media (max-width: 559px) {
+  .chip, .menu a { min-height: 44px; display: inline-flex; align-items: center; }
+  .card-title { font-size: 24px; }
+}
+@media (min-width: 900px) {
+  .wrap, .menu { max-width: 1120px; }
+  .grid { grid-template-columns: repeat(3, 1fr); }
+  .card-title { font-size: 30px; }
+  .tabs { display: none; }
+  body { padding-bottom: 0; }
+}
+@media (min-width: 1280px) {
+  .wrap, .menu { max-width: 1280px; }
+  .grid { grid-template-columns: repeat(4, 1fr); }
+}
 .ap-licao .btn, .ap-rev .btn, .btn[data-ap-apagar] { font-family: var(--f-head); font-weight: 700; font-size: 16px; text-transform: uppercase; letter-spacing: .02em; padding: 12px 20px; min-height: 48px; border: 2px solid var(--ink); background: var(--surface); color: var(--ink); cursor: pointer; box-shadow: 3px 3px 0 var(--ink); }
 .ap-licao .btn:active, .ap-rev .btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
 .ap-rev .btn[disabled], .ap-licao .btn[disabled] { opacity: .4; cursor: not-allowed; box-shadow: none; }

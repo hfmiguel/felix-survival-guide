@@ -157,15 +157,15 @@
 
   function montaPainel() {
     var app = document.getElementById('app');
-    if (!app || document.getElementById('pwa-diag')) return;
+    var alvo = document.getElementById('pwa-instalacao');
+    if (!alvo || document.getElementById('pwa-diag')) return;
     var sec = document.createElement('section');
     sec.id = 'pwa-diag';
-    sec.style.marginTop = '32px';
     sec.innerHTML = '<h3>Instalação como app</h3>' +
       '<p class="note">Se «Contexto seguro» for «não», o Edge não instala. Abra o guia por localhost ou HTTPS.</p>' +
       '<table class="tabela"><tbody></tbody></table>' +
       '<p><button type="button" class="chip" id="pwa-diag-atualizar">Atualizar diagnóstico</button></p>';
-    app.appendChild(sec);
+    alvo.appendChild(sec);
     diagnostica(sec);
     document.getElementById('pwa-diag-atualizar').addEventListener('click', function () { diagnostica(sec); });
   }
