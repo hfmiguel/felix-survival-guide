@@ -1,0 +1,40 @@
+{
+ "versao": 1,
+ "plantas": [
+  {
+   "id": "urtica-dioica",
+   "nome_cientifico": "Urtica dioica L., 1753",
+   "nomes_comuns": [
+    "Urtiga-comum",
+    "Common nettle"
+   ],
+   "familia": "Urticaceae",
+   "origem_nativa": "Europa até à Sibéria e Oeste da China, Noroeste de África",
+   "altura_media_cm": 120,
+   "habito": "Erva (herbácea)",
+   "duracao": "Perene",
+   "floracao": null,
+   "condicoes_ecologicas": {
+    "nota": "Indicadores de Ellenberg (Baseflor). São habitat selvagem típico, não limites de cultivo.",
+    "luz": "5/9 meia-sombra",
+    "humidade_atmosferica": "5/9 média",
+    "ph_otimo": "6,5 a 7",
+    "precipitacao_mm": "450 a 2400",
+    "temperatura_otima_min_c": -25,
+    "humidade_solo": "6/12 húmido",
+    "nutrientes_solo": "9/9 muito rico",
+    "salinidade_solo": "0/9 ausente de solos salinos"
+   },
+   "comestivel": "nao_verificado",
+   "nota_comestivel": "O Trefle indica 'parte comestível: folhas', mas não se usa como informação de segurança. Só entra com fonte oficial ou de toxicologia validada.",
+   "imagens": [],
+   "fontes": [
+    "trefle",
+    "baseflor"
+   ],
+   "estado": "por_verificar",
+   "notas": "Campo 'floracao' vazio na fonte. Sinónimos e variedades omitidos nesta versão."
+  }
+ ],
+ "versao_artefato": 157
+}

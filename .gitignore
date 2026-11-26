@@ -1,0 +1,25 @@
+# Base de dados SQLite (e ficheiros auxiliares)
+database/guia.sqlite
+database/guia.sqlite-*
+
+# Livros importados pelo utilizador (catálogo e conteúdo são pessoais)
+app/livros/*.json
+app/livros/*/
+!app/livros/README.md
+
+# Saídas locais
+resultados_grandes/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporários
+*.bak
+*.tmp
+*.log
+
+# Configuração local do Claude Code
+.claude/settings.local.json

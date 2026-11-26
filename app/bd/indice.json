@@ -1,0 +1,4970 @@
+{
+ "gerado_em": "2026-11-16",
+ "total_fichas": 536,
+ "fichas_orfas": [],
+ "subseccoes": [
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Ordem de prioridades",
+   "subseccao_id": "essenciais-prioridades",
+   "fichas": [
+    {
+     "id": "mig-essenciais-prioridades",
+     "nome": "Ordem de prioridades",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Regra dos 3",
+   "subseccao_id": "essenciais-regra-3",
+   "fichas": [
+    {
+     "id": "mig-essenciais-regra-3",
+     "nome": "Regra dos 3",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Abrigo",
+   "subseccao_id": "essenciais-abrigo",
+   "fichas": [
+    {
+     "id": "mig-essenciais-abrigo",
+     "nome": "Abrigo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "abrigo",
+     "nome": "Abrigo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "cabana",
+     "nome": "Cabana",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "tenda",
+     "nome": "Tenda",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "guia-abrigo-rapido",
+     "nome": "Abrigo de emergência em uma hora",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Fogo",
+   "subseccao_id": "essenciais-fogo",
+   "fichas": [
+    {
+     "id": "mig-essenciais-fogo",
+     "nome": "Fogo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "guia-fogueira-piramide",
+     "nome": "Fogueira em pirâmide",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "guia-fogueira-tipi",
+     "nome": "Fogueira em tipi",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Sinalização",
+   "subseccao_id": "essenciais-sinalizacao",
+   "fichas": [
+    {
+     "id": "mig-essenciais-sinalizacao",
+     "nome": "Sinalização",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Orientação",
+   "subseccao_id": "essenciais-orientacao",
+   "fichas": [
+    {
+     "id": "mig-essenciais-orientacao",
+     "nome": "Orientação",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "guia-orientacao-sol",
+     "nome": "Orientar-se pelo sol",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Kit de primeiro dia",
+   "subseccao_id": "ess-kit",
+   "fichas": [
+    {
+     "id": "mig-ess-kit",
+     "nome": "Kit de primeiro dia",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Roupa em camadas",
+   "subseccao_id": "ess-roupa",
+   "fichas": [
+    {
+     "id": "mig-ess-roupa",
+     "nome": "Roupa em camadas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Dormir ao frio",
+   "subseccao_id": "ess-dormir",
+   "fichas": [
+    {
+     "id": "mig-ess-dormir",
+     "nome": "Dormir ao frio",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Fogo com chuva",
+   "subseccao_id": "ess-chuva",
+   "fichas": [
+    {
+     "id": "mig-ess-chuva",
+     "nome": "Fogo com chuva",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Calor e sombra",
+   "subseccao_id": "ess-calor",
+   "fichas": [
+    {
+     "id": "mig-ess-calor",
+     "nome": "Calor e sombra",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Avisar alguém",
+   "subseccao_id": "ess-avisar",
+   "fichas": [
+    {
+     "id": "mig-ess-avisar",
+     "nome": "Avisar alguém",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Sinais de perigo",
+   "subseccao_id": "ess-perigos",
+   "fichas": [
+    {
+     "id": "mig-ess-perigos",
+     "nome": "Sinais de perigo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Escolher a rota",
+   "subseccao_id": "ess-rota",
+   "fichas": [
+    {
+     "id": "mig-ess-rota",
+     "nome": "Escolher a rota",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Ler o tempo",
+   "subseccao_id": "ess-tempo",
+   "fichas": [
+    {
+     "id": "mig-ess-tempo",
+     "nome": "Ler o tempo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Fogo seguro",
+   "subseccao_id": "ess-fogo-seguro",
+   "fichas": [
+    {
+     "id": "mig-ess-fogo-seguro",
+     "nome": "Fogo seguro",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Sol, estrelas e lua",
+   "subseccao_id": "essenciais-ceu",
+   "fichas": [
+    {
+     "id": "ceu-sol-direcao",
+     "nome": "Direção pelo sol",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "ceu-sombra-norte",
+     "nome": "Norte com uma vara e a sombra",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "ceu-estrela-polar",
+     "nome": "Estrela polar e Ursa Maior",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "ceu-hora-sol",
+     "nome": "Hora aproximada pelo sol",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "ceu-lua-fases",
+     "nome": "Fases da lua",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "ceu-lua-orientacao",
+     "nome": "Lua e orientação",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Mapa e bússola",
+   "subseccao_id": "essenciais-mapa",
+   "fichas": [
+    {
+     "id": "mapa-leitura",
+     "nome": "Ler um mapa",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "mapa-bussola",
+     "nome": "Bússola improvisada",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Higiene e saneamento",
+   "subseccao_id": "essenciais-higiene",
+   "fichas": [
+    {
+     "id": "higiene-maos",
+     "nome": "Lavar as mãos sem água",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "higiene-latrina",
+     "nome": "Latrina de emergência",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Racionamento e stock",
+   "subseccao_id": "essenciais-racionamento",
+   "fichas": [
+    {
+     "id": "racionar",
+     "nome": "Racionar água e comida",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Fogo sem fósforos",
+   "subseccao_id": "essenciais-fogo-sem-fosforos",
+   "fichas": [
+    {
+     "id": "fogo-pederneira",
+     "nome": "Fogo com pederneira e aço",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fogo-lente",
+     "nome": "Fogo com lente ou vidro",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fogo-chuva",
+     "nome": "Fogo com chuva ou madeira húmida",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Abrigo na neve",
+   "subseccao_id": "essenciais-abrigo-neve",
+   "fichas": [
+    {
+     "id": "abrigo-neve",
+     "nome": "Abrigo de neve de emergência",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Luz caseira",
+   "subseccao_id": "essenciais-luz",
+   "fichas": [
+    {
+     "id": "velas-caseiras",
+     "nome": "Velas caseiras",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Gestão do grupo",
+   "subseccao_id": "essenciais-grupo",
+   "fichas": [
+    {
+     "id": "grupo-criancas",
+     "nome": "Crianças em emergência",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "grupo-idosos",
+     "nome": "Idosos em emergência",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "grupo-animais",
+     "nome": "Animais de estimação",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "grupo-lideranca",
+     "nome": "Organizar o grupo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Comunicar sem rede",
+   "subseccao_id": "essenciais-comunicar",
+   "fichas": [
+    {
+     "id": "comu-espelho",
+     "nome": "Espelho de sinalização",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "comu-plano-contacto",
+     "nome": "Plano de contacto familiar",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "radio",
+     "nome": "Rádio",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "radio-funcionamento",
+     "nome": "Como funciona um rádio",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "radio-consertar",
+     "nome": "Como consertar um rádio",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "radio-construir",
+     "nome": "Construir um rádio de cristal",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "radio-configurar",
+     "nome": "Configurar um rádio",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "radio-emitir",
+     "nome": "Emitir sinal",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "antena",
+     "nome": "Antena",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "guia-sinal-sos",
+     "nome": "Enviar sinal SOS",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Lixo e resíduos",
+   "subseccao_id": "essenciais-lixo",
+   "fichas": [
+    {
+     "id": "higiene-lixo",
+     "nome": "Gestão do lixo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Cozinhar",
+   "subseccao_id": "essenciais-cozinhar",
+   "fichas": [
+    {
+     "id": "essenciais-cozinhar-node",
+     "nome": "Cozinhar sem fogão",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Apagão e falta de energia",
+   "subseccao_id": "essenciais-apagao",
+   "fichas": [
+    {
+     "id": "cenario-apagao",
+     "nome": "Apagão prolongado",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Operação em casa",
+   "subseccao_id": "essenciais-operacao",
+   "fichas": [
+    {
+     "id": "op-frigorifico-apagao",
+     "nome": "Frigorífico e congelador sem energia",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-regresso-casa",
+     "nome": "Regresso a casa depois de uma evacuação",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-carro",
+     "nome": "Verificação e kit do carro",
+     "ok": true,
+     "estado": "parcial"
+    },
+    {
+     "id": "op-gas-botija",
+     "nome": "Botija de gás: cheiro, válvula e guarda",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "op-limpeza-cheia",
+     "nome": "Limpeza depois de uma cheia",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "op-monoxido-carbono",
+     "nome": "Monóxido de carbono: sinais e o que fazer",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "op-tsunami",
+     "nome": "Tsunami: o que fazer e para onde ir",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-fogo-gordura-cozinha",
+     "nome": "Fogo de gordura na cozinha: o que fazer e o que nunca fazer",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "op-extintor",
+     "nome": "Extintor: quando usar e como (técnica PAAV)",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-incendio-casa-fuga",
+     "nome": "Incêndio em casa: plano de fuga e o que fazer",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-fumo-incendio",
+     "nome": "Fumo de incêndio florestal: proteger a respiração",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-preso-escombros",
+     "nome": "Depois de um sismo: preso nos escombros e perigos imediatos",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-lixivia-superficies",
+     "nome": "Desinfetar superfícies e latas com lixívia depois de cheias",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-estrada-inundada",
+     "nome": "Estrada inundada: dar a volta, nunca atravessar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-poco-desinfetar",
+     "nome": "Desinfetar um poço depois de uma cheia",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-roedores-limpeza",
+     "nome": "Limpar urina, fezes e ninhos de ratos sem adoecer",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-leite-cru",
+     "nome": "Leite cru: porque não se bebe sem pasteurizar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-roupa-cheia",
+     "nome": "Roupa usada na limpeza: lavar à parte, mesmo sem máquina",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-deslizamento-terras",
+     "nome": "Deslizamentos de terras e enxurradas de lama: sinais e o que fazer",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-cinza-vulcanica",
+     "nome": "Queda de cinza vulcânica: proteger-se, a água e a casa",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-abrigo-quimico",
+     "nome": "Fuga química no exterior: ficar em casa e selar uma divisão",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-agua-sodis",
+     "nome": "Desinfetar água ao sol em garrafas (método SODIS)",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-fumar-carne-aves",
+     "nome": "Fumar carne e aves com segurança",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-ovos-caseiros",
+     "nome": "Ovos de capoeira: limpar, guardar e cozinhar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-mercurio-termometro",
+     "nome": "Termómetro de mercúrio partido: limpar sem espalhar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-faixa-combustivel",
+     "nome": "Proteger a casa dos incêndios rurais: limpar a 2, 10 e 50 metros",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-sismo-preparar-casa",
+     "nome": "Preparar a casa para um sismo: fixar móveis e treinar «baixar, proteger, aguardar»",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-secar-fruta",
+     "nome": "Secar fruta ao sol ou no forno, e guardar sem ganhar bolor",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-galinhas-agua-comida",
+     "nome": "Galinhas: comida, água e o que evitar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-coalhada-caseira",
+     "nome": "Coalhada caseira: leite pasteurizado, culturas e frio",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-comida-cheia",
+     "nome": "Comida depois de uma cheia ou de um incêndio: o que deitar fora e o que salvar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-temperaturas-cozinhar",
+     "nome": "Temperaturas seguras para cozinhar carne, aves, peixe e ovos",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-sinais-terra-ar",
+     "nome": "Sinais no chão para aviões e helicópteros (V, X, N, Y e seta)",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "op-deficiencia-emergencia",
+     "nome": "Pessoas com deficiência numa emergência: plano, kit e cuidados",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-biotoxinas-marisco",
+     "nome": "Mexilhão, amêijoa e outros bivalves: toxinas que cozinhar não tira",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-carne-seca",
+     "nome": "Carne seca caseira: cozinhar antes de secar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-sacos-areia",
+     "nome": "Sacos de areia contra cheias: encher e empilhar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-tornado",
+     "nome": "Tornado: sinais e onde se abrigar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-agueiro",
+     "nome": "Agueiro (corrente de retorno): reconhecer e sair",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-deposito-agua-limpar",
+     "nome": "Depósitos de água: escolher, lavar e desinfetar antes de usar",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "op-restos-comida",
+     "nome": "Restos de comida: arrefecer depressa, guardar e reaquecer",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-cloro-gas",
+     "nome": "Cloro no ar (fuga ou lixívia misturada): sair, lavar-se e pedir ajuda",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-chucrute",
+     "nome": "Chucrute: conservar couve com sal e fermentação",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-cinza-incendio",
+     "nome": "Depois de um incêndio florestal: cinza, limpeza e regresso a casa",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-triquinose-caca",
+     "nome": "Carne de javali e de caça: triquinose e como a evitar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-queijo-fresco",
+     "nome": "Queijo fresco: leite pasteurizado, limpeza e frio",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-fumagem-frio-aviso",
+     "nome": "Fumagem a frio: porque é arriscada em casa",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-afugentar-animais-horta",
+     "nome": "Afugentar animais da horta: redes, cercas e afugentadores",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-cabras-alimentacao",
+     "nome": "Cabras: alimentação e cuidados",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "op-bolor-alimentos",
+     "nome": "Bolor nos alimentos: o que se aproveita e o que vai fora",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-guardar-batatas-cebolas",
+     "nome": "Guardar batatas, cebolas, abóboras e cenouras sem frigorífico",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-picles-vinagre",
+     "nome": "Picles em vinagre: acidez, sal e frascos",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-feijao-seco-guardar",
+     "nome": "Feijão e leguminosas secas: guardar e cozinhar",
+     "ok": true,
+     "estado": "verificado"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Documentos e dinheiro",
+   "subseccao_id": "essenciais-documentos",
+   "fichas": [
+    {
+     "id": "op-dinheiro-sem-rede",
+     "nome": "Dinheiro e pagamentos sem rede",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "op-documentos-copias",
+     "nome": "Documentos e cópias de segurança",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Treino: cenários",
+   "subseccao_id": "essenciais-treino-cenarios",
+   "fichas": [
+    {
+     "id": "op-cenario-sismo-replicas",
+     "nome": "Sismo seguido de réplicas",
+     "ok": true,
+     "estado": "texto_proprio"
+    },
+    {
+     "id": "op-cenario-apagao-frio",
+     "nome": "Apagão com frio",
+     "ok": true,
+     "estado": "texto_proprio"
+    },
+    {
+     "id": "op-cenario-regresso",
+     "nome": "Regresso a casa depois de evacuação",
+     "ok": true,
+     "estado": "texto_proprio"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Treino: decisões",
+   "subseccao_id": "essenciais-treino-decisoes",
+   "fichas": [
+    {
+     "id": "op-decisao-documentos",
+     "nome": "Perdeu os documentos",
+     "ok": true,
+     "estado": "texto_proprio"
+    },
+    {
+     "id": "op-decisao-agua",
+     "nome": "A fonte de água secou",
+     "ok": true,
+     "estado": "texto_proprio"
+    },
+    {
+     "id": "op-decisao-boato",
+     "nome": "Duas informações contraditórias",
+     "ok": true,
+     "estado": "texto_proprio"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Folhas para imprimir",
+   "subseccao_id": "essenciais-folhas",
+   "fichas": [
+    {
+     "id": "op-folha-contactos",
+     "nome": "Folha: contactos de emergência",
+     "ok": true,
+     "estado": "texto_proprio"
+    },
+    {
+     "id": "op-folha-agua",
+     "nome": "Folha: reserva de água",
+     "ok": true,
+     "estado": "texto_proprio"
+    },
+    {
+     "id": "op-folha-medicacao",
+     "nome": "Folha: medicação",
+     "ok": true,
+     "estado": "texto_proprio"
+    },
+    {
+     "id": "op-folha-incidentes",
+     "nome": "Folha: registo de incidentes",
+     "ok": true,
+     "estado": "texto_proprio"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Frio e aquecimento",
+   "subseccao_id": "essenciais-frio",
+   "fichas": [
+    {
+     "id": "op-frio-extremo",
+     "nome": "Frio extremo: preparar e agir",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-aquecer-sem-energia",
+     "nome": "Como se aquecer em casa sem energia",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-frieiras",
+     "nome": "Frieiras: comichão nos dedos depois do frio",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-carro-neve",
+     "nome": "Preso no carro com neve ou gelo: ficar, arejar e aquecer",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-velas-seguranca",
+     "nome": "Velas num apagão: como não pegar fogo à casa",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-canos-congelados",
+     "nome": "Canos congelados: prevenir e descongelar sem chama",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-aquecimento-seguro",
+     "nome": "Aquecedores, lareiras e salamandras: 1 metro livre e cinzas frias",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-neve-gelo",
+     "nome": "Tirar neve e andar no gelo: coração, costas e quedas",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-gelo-espessura",
+     "nome": "Gelo fino: espessura mínima para andar sobre lagos e rios",
+     "ok": true,
+     "estado": "verificado"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Calor fora de casa",
+   "subseccao_id": "essenciais-calor",
+   "fichas": [
+    {
+     "id": "op-calor-fora",
+     "nome": "Calor fora de casa: prevenção",
+     "ok": true,
+     "estado": "parcial"
+    },
+    {
+     "id": "op-queimadura-solar",
+     "nome": "Queimadura solar: arrefecer e quando procurar ajuda",
+     "ok": true,
+     "estado": "por_verificar"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Estações e clima",
+   "subseccao_id": "essenciais-estacoes",
+   "fichas": [
+    {
+     "id": "op-estacoes-clima",
+     "nome": "Estações e clima em Portugal",
+     "ok": true,
+     "estado": "parcial"
+    },
+    {
+     "id": "op-calor-casa",
+     "nome": "Onda de calor: manter a casa fresca e proteger quem está em risco",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-rotacao-culturas",
+     "nome": "Rotação de culturas: mudar a horta de sítio cada ano",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-toupeiras-horta",
+     "nome": "Toupeiras na horta: montes de terra e formas de as afastar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-aves-horta-redes",
+     "nome": "Aves na horta: redes e proteção das sementeiras",
+     "ok": true,
+     "estado": "verificado"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Ferramentas: afiar, manter, reparar",
+   "subseccao_id": "essenciais-ferramentas",
+   "fichas": [
+    {
+     "id": "op-afiar-faca",
+     "nome": "Afiar uma faca com pedra",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-afiar-machado",
+     "nome": "Afiar um machado com lima e pedra",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-manter-ferramentas",
+     "nome": "Limpar, proteger e guardar ferramentas",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-cabo-solto",
+     "nome": "Apertar a cabeça de um machado ou martelo",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-seguranca-ferramentas",
+     "nome": "Segurança com ferramentas de corte e de golpe",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-escada-segura",
+     "nome": "Escadas portáteis: subir e trabalhar sem cair",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-motosserra",
+     "nome": "Motosserra: cortar árvores caídas sem se ferir",
+     "ok": true,
+     "estado": "verificado"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Materiais: madeira, vidro, cobre e conservação",
+   "subseccao_id": "essenciais-materiais",
+   "fichas": [
+    {
+     "id": "op-madeira-seguranca",
+     "nome": "Trabalhar madeira com ferramentas manuais, em segurança",
+     "ok": true,
+     "estado": "parcial"
+    },
+    {
+     "id": "op-madeira-secar-guardar",
+     "nome": "Secar e guardar madeira para não apodrecer",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-vidro-seguranca",
+     "nome": "Janela partida e cacos de vidro",
+     "ok": true,
+     "estado": "parcial"
+    },
+    {
+     "id": "op-conservar-materiais",
+     "nome": "Conservar materiais: humidade, bolor e pragas",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-cobre",
+     "nome": "Cobre em panelas, recipientes e água: o que evitar",
+     "ok": true,
+     "estado": "parcial"
+    },
+    {
+     "id": "op-metal-fundir-seguranca",
+     "nome": "Fundir metal em casa: humidade, fumos e proteção",
+     "ok": true,
+     "estado": "parcial"
+    },
+    {
+     "id": "op-vidro-fundir-seguranca",
+     "nome": "Fundir vidro em casa: notas de segurança e arrefecimento",
+     "ok": true,
+     "estado": "por_verificar"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Energia: gerador e partilha de energia",
+   "subseccao_id": "essenciais-energia",
+   "fichas": [
+    {
+     "id": "op-gerador-partilha",
+     "nome": "Gerador: nunca ligar à instalação da casa sem comutador",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "pilha",
+     "nome": "Pilhas e energia",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fio-cobre",
+     "nome": "Fio de cobre",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "op-baterias-litio",
+     "nome": "Baterias de lítio: carregar, guardar e o que fazer se incharem ou se molharem",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-telemovel-emergencia",
+     "nome": "Telemóvel numa emergência: SMS, bateria e rede sobrecarregada",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-cabos-eletricos-caidos",
+     "nome": "Cabos elétricos caídos: ficar a 10 metros e não tocar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-eletrico-extensoes",
+     "nome": "Extensões e tomadas: não sobrecarregar e quando substituir",
+     "ok": true,
+     "estado": "verificado"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Água: rega por gota a gota",
+   "subseccao_id": "essenciais-agua",
+   "fichas": [
+    {
+     "id": "op-rega-gota",
+     "nome": "Rega por gota a gota: pressão, filtro e drenagem",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-hidroponia",
+     "nome": "Hidroponia: cultivar sem terra, com cuidado",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-agua-escondida-casa",
+     "nome": "Água escondida em casa quando a torneira falha",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-filtros-agua-portateis",
+     "nome": "Filtros portáteis, pastilhas e luz UV: o que cada um elimina",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-formula-bebe",
+     "nome": "Leite de fórmula para bebés numa emergência: água segura e preparar a cada refeição",
+     "ok": true,
+     "estado": "verificado"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Essenciais",
+   "categoria_id": "essenciais",
+   "subseccao": "Saúde básica: soro, ervas e sinais de alerta",
+   "subseccao_id": "essenciais-saude-basica",
+   "fichas": [
+    {
+     "id": "op-soro-reidratacao",
+     "nome": "Soro de reidratação oral: quando usar e quando procurar ajuda",
+     "ok": true,
+     "estado": "parcial"
+    },
+    {
+     "id": "op-ervas-perigosas",
+     "nome": "Ervas e suplementos que podem causar danos graves",
+     "ok": true,
+     "estado": "parcial"
+    },
+    {
+     "id": "op-erva-agnocasto-exemplo",
+     "nome": "Exemplo de leitura de monografia: agnocasto (contraindicações)",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "sinais-112",
+     "nome": "Sinais que pedem 112 agora",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "sint-febre",
+     "nome": "Febre",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "febre-infecao",
+     "nome": "Infeção viral ou bacteriana",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "febre-calor",
+     "nome": "Calor, insolação ou esforço excessivo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "febre-medicamento",
+     "nome": "Reação a medicamento ou vacina",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "sint-diarreia",
+     "nome": "Diarreia",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "diarreia-gastro",
+     "nome": "Gastroenterite viral ou bacteriana",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "diarreia-intoxicacao",
+     "nome": "Intoxicação alimentar",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "diarreia-antibiotico",
+     "nome": "Diarreia associada a antibiótico",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "sint-peito",
+     "nome": "Dor no peito",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "sint-hemorragia",
+     "nome": "Hemorragia",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "sint-entorse",
+     "nome": "Entorse",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "sint-queimadura",
+     "nome": "Queimadura",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "op-ferida-tetano",
+     "nome": "Feridas sujas e tétano",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "op-hemorragia-nasal",
+     "nome": "Sangue do nariz: como parar e quando procurar ajuda",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "op-mordedura-animal",
+     "nome": "Mordedura de animal: lavar, vigiar e quando ir ao médico",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "op-avc-sinais",
+     "nome": "AVC: sinais FAST e o que fazer",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "op-asma-crise",
+     "nome": "Crise de asma: o que fazer e quando ligar 112",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-sepsis-sinais",
+     "nome": "Sepsis: sinais e quando ir já às urgências",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-meningite-sinais",
+     "nome": "Meningite: sinais e quando ligar 112",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-apendicite-sinais",
+     "nome": "Apendicite: sinais e quando ir às urgências",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-bolhas-pes",
+     "nome": "Bolhas nos pés e nas mãos: proteger e quando procurar ajuda",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "op-dor-dentes",
+     "nome": "Dor de dentes: alívio em casa e quando procurar ajuda",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "op-constipacao",
+     "nome": "Constipação: cuidados em casa e quando procurar ajuda",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "op-piolhos",
+     "nome": "Piolhos: detetar, tratar e não espalhar",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "op-posicao-lateral",
+     "nome": "Posição lateral de segurança: quando e como",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-estado-choque",
+     "nome": "Estado de choque: sinais e o que fazer",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-kit-primeiros-socorros",
+     "nome": "Kit de primeiros socorros: o que ter em casa",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-sarna",
+     "nome": "Sarna: reconhecer, tratar e não espalhar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-colera",
+     "nome": "Cólera: água contaminada, sinais e reidratação",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-infecao-urinaria",
+     "nome": "Infeção urinária: sinais, cuidados e quando procurar ajuda",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-ataque-panico",
+     "nome": "Ataque de pânico: o que sentir e o que fazer",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-pe-trincheira",
+     "nome": "Pé de trincheira: pés molhados durante muito tempo",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-peixe-aranha",
+     "nome": "Picada de peixe-aranha na praia: água quente e o que evitar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-queimadura-quimica",
+     "nome": "Queimadura química: ácidos, lixívia e produtos de limpeza",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-conjuntivite",
+     "nome": "Conjuntivite (olho vermelho): cuidados e sinais de alarme",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-pe-atleta",
+     "nome": "Pé de atleta: fungos entre os dedos",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-prisao-ventre",
+     "nome": "Prisão de ventre: comida, água e rotina",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-percevejos",
+     "nome": "Percevejos da cama: sinais, picadas e como os travar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-celulite-infecao",
+     "nome": "Celulite (infeção da pele): pele quente, inchada e dolorosa",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-leptospirose",
+     "nome": "Leptospirose: água de cheias, ratos e feridas",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-lesao-coluna",
+     "nome": "Suspeita de lesão na coluna: não mexer e segurar a cabeça",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-dente-partido",
+     "nome": "Dente arrancado: guardar, recolocar e ir ao dentista",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-varicela",
+     "nome": "Varicela: cuidados em casa e quando procurar ajuda",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-impetigo",
+     "nome": "Impetigo: feridas com crosta cor de mel",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-intoxicacao-ingestao",
+     "nome": "Envenenamento: engoliu, tocou ou respirou algo perigoso",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-desfibrilhador",
+     "nome": "Desfibrilhador (DAE): como usar numa paragem cardíaca",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-hepatite-a",
+     "nome": "Hepatite A: água, mãos sujas e olhos amarelos",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-febre-tifoide",
+     "nome": "Febre tifoide: febre longa depois de água ou comida contaminadas",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-doenca-lyme",
+     "nome": "Doença de Lyme: carraças, mancha na pele e quando procurar ajuda",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-botulismo",
+     "nome": "Botulismo: conservas caseiras, sinais e o que fazer",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-escorbuto",
+     "nome": "Escorbuto: falta de vitamina C em dietas sem fruta nem legumes",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-dor-ouvido",
+     "nome": "Dor de ouvidos: alívio em casa e sinais de alarme",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-dor-garganta",
+     "nome": "Dor de garganta: cuidados em casa e quando é urgente",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-gripe",
+     "nome": "Gripe: distinguir da constipação, cuidados e sinais de alarme",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-parto-emergencia",
+     "nome": "Parto de emergência: o bebé vem antes de chegar ao hospital",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-tipos-sangue",
+     "nome": "Tipos de sangue: o que são e para que servem",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-isolar-doente-casa",
+     "nome": "Isolar um doente em casa: quarto, máscara e mãos",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-higiene-pouca-agua",
+     "nome": "Higiene com pouca água: mãos, banho, dentes e feridas",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-sarampo",
+     "nome": "Sarampo: sinais, cuidados em casa e quando é urgente",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-oxiuros",
+     "nome": "Oxiúros (lombrigas pequenas): comichão no rabo e como não voltar a apanhar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-insulina-sem-frio",
+     "nome": "Insulina sem frigorífico: guardar, usar e trocar numa emergência",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-medicamentos-desastre",
+     "nome": "Medicamentos depois de cheias, incêndios e apagões: o que guardar e o que deitar fora",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-objeto-nariz-ouvido",
+     "nome": "Objeto no nariz ou no ouvido, e pilhas de botão",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-contacto-proximo-casa",
+     "nome": "Contacto próximo com uma pessoa doente em casa",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-stress-catastrofe",
+     "nome": "Stress depois de uma catástrofe: reações comuns e como cuidar de si",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-criancas-catastrofe",
+     "nome": "Crianças depois de uma catástrofe: reações por idade e como ajudar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-processionaria",
+     "nome": "Lagarta-do-pinheiro (processionária): pelos que queimam pele e olhos",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-enxame-abelhas",
+     "nome": "Enxame de abelhas: não mexer e o que fazer se atacarem",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-dor-cabeca",
+     "nome": "Dor de cabeça: alívio em casa e sinais de alarme",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-tinha",
+     "nome": "Tinha (micose da pele): mancha em anel e como não a espalhar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-insonia",
+     "nome": "Insónia: dormir mal e o que ajuda",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-primeiros-socorros-psicologicos",
+     "nome": "Primeiros socorros psicológicos: observar, ouvir e ligar",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "op-biberoes-emergencia",
+     "nome": "Biberões e utensílios do bebé: limpar numa emergência",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-giardia",
+     "nome": "Giardíase: diarreia por água de rios, lagos e nascentes",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-luto",
+     "nome": "Luto e perda: o que é normal sentir e o que ajuda",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-raiva",
+     "nome": "Raiva: mordedura ou arranhão de animal e lavar 15 minutos",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-unha-encravada",
+     "nome": "Unha encravada: aliviar em casa e quando procurar ajuda",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-urticaria",
+     "nome": "Urticária: manchas que dão comichão e quando é alergia grave",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-tuberculose",
+     "nome": "Tuberculose: tosse que não passa, contágio e tratamento até ao fim",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-escarlatina",
+     "nome": "Escarlatina: garganta, língua de morango e pele de lixa",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-quimico-olho",
+     "nome": "Químico ou objeto no olho: lavar 20 minutos e quando é urgente",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-convulsao-febril",
+     "nome": "Convulsão com febre numa criança: proteger, cronometrar e quando é urgente",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-objeto-espetado",
+     "nome": "Objeto espetado numa ferida: não puxar e pressionar dos lados",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-tipoia-braco",
+     "nome": "Tipoia de braço com ligadura triangular: passo a passo",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-vespa-asiatica",
+     "nome": "Vespa-asiática: reconhecer, ficar a 5 metros do ninho e o que fazer se picar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-herpes-labial",
+     "nome": "Herpes labial: cuidados e quando procurar ajuda",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-rcp-crianca-bebe",
+     "nome": "RCP em crianças e bebés: 5 insuflações primeiro, depois 30 compressões e 2 insuflações",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-engasgo-crianca-bebe",
+     "nome": "Engasgamento em bebés e crianças: pancadas nas costas e compressões",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-agua-fria-flutuar",
+     "nome": "Cair em água fria: esperar um minuto e flutuar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-furunculo",
+     "nome": "Furúnculos: compressas mornas, não espremer e quando procurar ajuda",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-peste",
+     "nome": "Peste: pulgas, roedores mortos e quando é urgente",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-dor-costas",
+     "nome": "Dor de costas: manter-se ativo e sinais de alarme",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-gelo-cair",
+     "nome": "Cair através do gelo: auto-salvamento passo a passo",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-crupe",
+     "nome": "Crupe: tosse «de foca» em crianças pequenas e quando é urgente",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-bronquiolite",
+     "nome": "Bronquiolite: bebés com tosse, respiração rápida e dificuldade em mamar",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-pneumonia",
+     "nome": "Pneumonia: tosse, falta de ar e febre, e quando é urgente",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-zona-herpes-zoster",
+     "nome": "Zona (herpes-zóster): erupção dolorosa de um só lado do corpo",
+     "ok": true,
+     "estado": "verificado"
+    },
+    {
+     "id": "op-mao-pe-boca",
+     "nome": "Doença mão-pé-boca: aftas, manchas nas mãos e nos pés",
+     "ok": true,
+     "estado": "verificado"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Quanto e porquê",
+   "subseccao_id": "agua-quanto",
+   "fichas": [
+    {
+     "id": "mig-agua-quanto",
+     "nome": "Quanto e porquê",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Potável ou não",
+   "subseccao_id": "agua-potavel",
+   "fichas": [
+    {
+     "id": "mig-agua-potavel",
+     "nome": "Potável ou não",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Tratar a água",
+   "subseccao_id": "agua-tratar",
+   "fichas": [
+    {
+     "id": "mig-agua-tratar",
+     "nome": "Tratar a água",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "guia-agua-fervura",
+     "nome": "Purificar água por fervura",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Remover sal do mar",
+   "subseccao_id": "agua-sal",
+   "fichas": [
+    {
+     "id": "mig-agua-sal",
+     "nome": "Remover sal do mar",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "guia-captar-agua",
+     "nome": "Destilador solar",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Outras bebidas",
+   "subseccao_id": "agua-outras",
+   "fichas": [
+    {
+     "id": "mig-agua-outras",
+     "nome": "Outras bebidas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Sinais de desidratação",
+   "subseccao_id": "agua-desidratacao",
+   "fichas": [
+    {
+     "id": "mig-agua-desidratacao",
+     "nome": "Sinais de desidratação",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Racionar a água",
+   "subseccao_id": "agua-racionar",
+   "fichas": [
+    {
+     "id": "mig-agua-racionar",
+     "nome": "Racionar a água",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Recolher água da chuva",
+   "subseccao_id": "agua-chuva",
+   "fichas": [
+    {
+     "id": "mig-agua-chuva",
+     "nome": "Recolher água da chuva",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Recolher orvalho",
+   "subseccao_id": "agua-orvalho",
+   "fichas": [
+    {
+     "id": "mig-agua-orvalho",
+     "nome": "Recolher orvalho",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Água de plantas",
+   "subseccao_id": "agua-plantas",
+   "fichas": [
+    {
+     "id": "mig-agua-plantas",
+     "nome": "Água de plantas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Filtro de carvão",
+   "subseccao_id": "agua-carvao",
+   "fichas": [
+    {
+     "id": "mig-agua-carvao",
+     "nome": "Filtro de carvão",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Escolher a origem",
+   "subseccao_id": "agua-origem",
+   "fichas": [
+    {
+     "id": "mig-agua-origem",
+     "nome": "Escolher a origem",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Cheiro e sabor não bastam",
+   "subseccao_id": "agua-cheiro",
+   "fichas": [
+    {
+     "id": "mig-agua-cheiro",
+     "nome": "Cheiro e sabor não bastam",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Captar água",
+   "subseccao_id": "agua-captacao",
+   "fichas": [
+    {
+     "id": "agua-chuva",
+     "nome": "Recolher água da chuva",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "agua-fontes",
+     "nome": "Encontrar fontes e nascentes",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Desinfeção química",
+   "subseccao_id": "agua-quimica",
+   "fichas": [
+    {
+     "id": "purificacao-quimica",
+     "nome": "Desinfeção com lixívia",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Água e bebidas",
+   "categoria_id": "agua",
+   "subseccao": "Armazenar água",
+   "subseccao_id": "agua-armazenamento",
+   "fichas": [
+    {
+     "id": "agua-armazenar",
+     "nome": "Guardar água em casa",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Regra de ouro",
+   "subseccao_id": "comida-regra",
+   "fichas": [
+    {
+     "id": "mig-comida-regra",
+     "nome": "Regra de ouro",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Venenosas",
+   "subseccao_id": "comida-venenosas",
+   "fichas": [
+    {
+     "id": "mig-comida-venenosas",
+     "nome": "Venenosas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Comestíveis seguros",
+   "subseccao_id": "comida-segura",
+   "fichas": [
+    {
+     "id": "mig-comida-segura",
+     "nome": "Comestíveis seguros",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Proteína",
+   "subseccao_id": "comida-proteina",
+   "fichas": [
+    {
+     "id": "mig-comida-proteina",
+     "nome": "Proteína",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Curar e conservar",
+   "subseccao_id": "comida-conservar",
+   "fichas": [
+    {
+     "id": "mig-comida-conservar",
+     "nome": "Curar e conservar",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Cogumelos comestíveis",
+   "subseccao_id": "comida-cogumelos",
+   "fichas": [
+    {
+     "id": "mig-comida-cogumelos",
+     "nome": "Cogumelos comestíveis",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Plantas que enganam",
+   "subseccao_id": "comida-enganos",
+   "fichas": [
+    {
+     "id": "mig-comida-enganos",
+     "nome": "Plantas que enganam",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Insetos comestíveis",
+   "subseccao_id": "comida-insetos",
+   "fichas": [
+    {
+     "id": "mig-comida-insetos",
+     "nome": "Insetos comestíveis",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Peixe de água doce",
+   "subseccao_id": "comida-peixe-doce",
+   "fichas": [
+    {
+     "id": "mig-comida-peixe-doce",
+     "nome": "Peixe de água doce",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Cozinhar nas brasas",
+   "subseccao_id": "comida-brasas",
+   "fichas": [
+    {
+     "id": "mig-comida-brasas",
+     "nome": "Cozinhar nas brasas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Ervas aromáticas",
+   "subseccao_id": "comida-ervas",
+   "fichas": [
+    {
+     "id": "mig-comida-ervas",
+     "nome": "Ervas aromáticas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Pinhões e castanhas",
+   "subseccao_id": "comida-pinhoes",
+   "fichas": [
+    {
+     "id": "mig-comida-pinhoes",
+     "nome": "Pinhões e castanhas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Frutos silvestres com cuidado",
+   "subseccao_id": "comida-frutos",
+   "fichas": [
+    {
+     "id": "mig-comida-frutos",
+     "nome": "Frutos silvestres com cuidado",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Cozer e ferver",
+   "subseccao_id": "comida-cozer",
+   "fichas": [
+    {
+     "id": "mig-comida-cozer",
+     "nome": "Cozer e ferver",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Gordura e energia",
+   "subseccao_id": "comida-gordura",
+   "fichas": [
+    {
+     "id": "mig-comida-gordura",
+     "nome": "Gordura e energia",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Ovos e leite",
+   "subseccao_id": "comida-ovos",
+   "fichas": [
+    {
+     "id": "mig-comida-ovos",
+     "nome": "Ovos e leite",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Alimentos: calorias, plantio e conservação",
+   "subseccao_id": "comida-alimentos",
+   "fichas": [
+    {
+     "id": "alim-batata",
+     "nome": "Batata",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-batata-doce",
+     "nome": "Batata-doce",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-feijao",
+     "nome": "Feijão-seco",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-grao-de-bico",
+     "nome": "Grão-de-bico",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-lentilha",
+     "nome": "Lentilha",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-milho",
+     "nome": "Milho",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-arroz",
+     "nome": "Arroz",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-aveia",
+     "nome": "Aveia",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-castanha",
+     "nome": "Castanha-portuguesa",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-noz",
+     "nome": "Noz",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-amendoim",
+     "nome": "Amendoim",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-ovo",
+     "nome": "Ovo",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-sardinha",
+     "nome": "Sardinha",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-tomate",
+     "nome": "Tomate",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-cenoura",
+     "nome": "Cenoura",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-abobora",
+     "nome": "Abóbora",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-couve",
+     "nome": "Couve",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-alface",
+     "nome": "Alface",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-cebola",
+     "nome": "Cebola",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-alho",
+     "nome": "Alho",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-azeite",
+     "nome": "Azeite",
+     "ok": true,
+     "estado": "texto_bd"
+    },
+    {
+     "id": "alim-mel",
+     "nome": "Mel",
+     "ok": true,
+     "estado": "texto_bd"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Peixe e marisco",
+   "subseccao_id": "comida-peixe-marisco",
+   "fichas": [
+    {
+     "id": "pei-truta",
+     "nome": "Truta-de-rio",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "pei-barbo",
+     "nome": "Barbo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "pei-carapau",
+     "nome": "Carapau",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "pei-robalo",
+     "nome": "Robalo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "pei-dourada",
+     "nome": "Dourada",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "mar-polvo",
+     "nome": "Polvo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "mar-lula",
+     "nome": "Lula",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "mar-mexilhao",
+     "nome": "Mexilhão",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "mar-ameijoa",
+     "nome": "Amêijoa",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Enlatados",
+   "subseccao_id": "comida-enlatados",
+   "fichas": [
+    {
+     "id": "enl-atum",
+     "nome": "Atum em conserva",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "enl-sardinha-lata",
+     "nome": "Sardinha em lata",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "enl-feijao-lata",
+     "nome": "Feijão em lata",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "enl-grao-lata",
+     "nome": "Grão-de-bico em lata",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "enl-ervilhas-lata",
+     "nome": "Ervilhas em lata",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "enl-tomate-pelado",
+     "nome": "Tomate pelado em lata",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "enl-milho-lata",
+     "nome": "Milho doce em lata",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "enl-pessego-calda",
+     "nome": "Pêssego em calda",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "enl-carne-lata",
+     "nome": "Carne em conserva",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Comida",
+   "categoria_id": "comida",
+   "subseccao": "Produção caseira de alimentos",
+   "subseccao_id": "comida-producao",
+   "fichas": [
+    {
+     "id": "sal-evaporacao",
+     "nome": "Sal por evaporação",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Faca",
+   "subseccao_id": "ferr-faca",
+   "fichas": [
+    {
+     "id": "mig-ferr-faca",
+     "nome": "Faca",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Machado",
+   "subseccao_id": "ferr-machado",
+   "fichas": [
+    {
+     "id": "mig-ferr-machado",
+     "nome": "Machado",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Serra de arco",
+   "subseccao_id": "ferr-serra",
+   "fichas": [
+    {
+     "id": "mig-ferr-serra",
+     "nome": "Serra de arco",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Arco de fricção",
+   "subseccao_id": "ferr-arco",
+   "fichas": [
+    {
+     "id": "mig-ferr-arco",
+     "nome": "Arco de fricção",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Pedra de afiar",
+   "subseccao_id": "ferr-afiar",
+   "fichas": [
+    {
+     "id": "mig-ferr-afiar",
+     "nome": "Pedra de afiar",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Sílex lascado",
+   "subseccao_id": "ferr-silex",
+   "fichas": [
+    {
+     "id": "mig-ferr-silex",
+     "nome": "Sílex lascado",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Cabo para lâmina",
+   "subseccao_id": "ferr-cabo",
+   "fichas": [
+    {
+     "id": "mig-ferr-cabo",
+     "nome": "Cabo para lâmina",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Martelo de pedra",
+   "subseccao_id": "ferr-martelo",
+   "fichas": [
+    {
+     "id": "mig-ferr-martelo",
+     "nome": "Martelo de pedra",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Vara afiada",
+   "subseccao_id": "ferr-lanca",
+   "fichas": [
+    {
+     "id": "mig-ferr-lanca",
+     "nome": "Vara afiada",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Vara de escavação",
+   "subseccao_id": "ferr-vara",
+   "fichas": [
+    {
+     "id": "mig-ferr-vara",
+     "nome": "Vara de escavação",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Pá de madeira",
+   "subseccao_id": "ferr-pa",
+   "fichas": [
+    {
+     "id": "mig-ferr-pa",
+     "nome": "Pá de madeira",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Cinzel de pedra",
+   "subseccao_id": "ferr-cinzel",
+   "fichas": [
+    {
+     "id": "mig-ferr-cinzel",
+     "nome": "Cinzel de pedra",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Faca de bambu",
+   "subseccao_id": "ferr-bambu",
+   "fichas": [
+    {
+     "id": "mig-ferr-bambu",
+     "nome": "Faca de bambu",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Gancho de madeira",
+   "subseccao_id": "ferr-gancho",
+   "fichas": [
+    {
+     "id": "mig-ferr-gancho",
+     "nome": "Gancho de madeira",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Tenda com lona",
+   "subseccao_id": "ferr-tenda",
+   "fichas": [
+    {
+     "id": "mig-ferr-tenda",
+     "nome": "Tenda com lona",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Recipiente de barro",
+   "subseccao_id": "ferr-recipiente",
+   "fichas": [
+    {
+     "id": "mig-ferr-recipiente",
+     "nome": "Recipiente de barro",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Pinça de madeira",
+   "subseccao_id": "ferr-pinca",
+   "fichas": [
+    {
+     "id": "mig-ferr-pinca",
+     "nome": "Pinça de madeira",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Tripé para panela",
+   "subseccao_id": "ferr-tripe",
+   "fichas": [
+    {
+     "id": "mig-ferr-tripe",
+     "nome": "Tripé para panela",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Crivo de cesto",
+   "subseccao_id": "ferr-crivo",
+   "fichas": [
+    {
+     "id": "mig-ferr-crivo",
+     "nome": "Crivo de cesto",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Furador de osso ou pedra",
+   "subseccao_id": "ferr-furador",
+   "fichas": [
+    {
+     "id": "mig-ferr-furador",
+     "nome": "Furador de osso ou pedra",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Ferramentas de pedra e madeira",
+   "subseccao_id": "ferramentas-pedra-madeira",
+   "fichas": [
+    {
+     "id": "ferr-martelo-pedra",
+     "nome": "Martelo de pedra",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "ferr-pinca-madeira",
+     "nome": "Pinça de madeira",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Ferramentas",
+   "categoria_id": "ferramentas",
+   "subseccao": "Trabalhar metal",
+   "subseccao_id": "ferramentas-metal",
+   "fichas": [
+    {
+     "id": "ferr-forja",
+     "nome": "Forja de fortuna",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Nós básicos",
+   "subseccao_id": "manuais-nos",
+   "fichas": [
+    {
+     "id": "no-direito",
+     "nome": "Nó direito",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "no-volta",
+     "nome": "Nó de volta",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "no-cabeca",
+     "nome": "Nó de cabeçada",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Cordas improvisadas",
+   "subseccao_id": "manuais-cordas",
+   "fichas": [
+    {
+     "id": "mig-manuais-cordas",
+     "nome": "Cordas improvisadas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "corda",
+     "nome": "Corda",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Madeira e estacas",
+   "subseccao_id": "manuais-madeira",
+   "fichas": [
+    {
+     "id": "mig-manuais-madeira",
+     "nome": "Madeira e estacas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "madeira",
+     "nome": "Madeira",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Nó de escota",
+   "subseccao_id": "manuais-escota",
+   "fichas": [
+    {
+     "id": "mig-manuais-escota",
+     "nome": "Nó de escota",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Nó de correr",
+   "subseccao_id": "manuais-correr",
+   "fichas": [
+    {
+     "id": "mig-manuais-correr",
+     "nome": "Nó de correr",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Nó de pescador",
+   "subseccao_id": "manuais-pescador",
+   "fichas": [
+    {
+     "id": "mig-manuais-pescador",
+     "nome": "Nó de pescador",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Nó de catau",
+   "subseccao_id": "manuais-catau",
+   "fichas": [
+    {
+     "id": "mig-manuais-catau",
+     "nome": "Nó de catau",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Amarração quadrada",
+   "subseccao_id": "manuais-amarracao",
+   "fichas": [
+    {
+     "id": "mig-manuais-amarracao",
+     "nome": "Amarração quadrada",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Cesto de vime",
+   "subseccao_id": "manuais-cesto",
+   "fichas": [
+    {
+     "id": "mig-manuais-cesto",
+     "nome": "Cesto de vime",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Esteira de juncos",
+   "subseccao_id": "manuais-esteira",
+   "fichas": [
+    {
+     "id": "mig-manuais-esteira",
+     "nome": "Esteira de juncos",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Saco de fibras",
+   "subseccao_id": "manuais-saco",
+   "fichas": [
+    {
+     "id": "mig-manuais-saco",
+     "nome": "Saco de fibras",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Entalhe básico em madeira",
+   "subseccao_id": "manuais-entalhe",
+   "fichas": [
+    {
+     "id": "mig-manuais-entalhe",
+     "nome": "Entalhe básico em madeira",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Secar madeira",
+   "subseccao_id": "manuais-secar",
+   "fichas": [
+    {
+     "id": "mig-manuais-secar",
+     "nome": "Secar madeira",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Colher de madeira",
+   "subseccao_id": "manuais-colher",
+   "fichas": [
+    {
+     "id": "mig-manuais-colher",
+     "nome": "Colher de madeira",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Cola de resina",
+   "subseccao_id": "manuais-cola",
+   "fichas": [
+    {
+     "id": "mig-manuais-cola",
+     "nome": "Cola de resina",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Costura e reparação",
+   "subseccao_id": "manuais-costura",
+   "fichas": [
+    {
+     "id": "costura-remendo",
+     "nome": "Remendar roupa à mão",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "costura-calcado",
+     "nome": "Reparar calçado",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Trabalhos manuais",
+   "categoria_id": "manuais",
+   "subseccao": "Cestaria e cordel",
+   "subseccao_id": "manuais-fibras",
+   "fichas": [
+    {
+     "id": "manuais-cesto",
+     "nome": "Cesto simples de ramos",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "manuais-corda",
+     "nome": "Cordel de fibras vegetais",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Pegadas",
+   "subseccao_id": "animais-pegadas",
+   "fichas": [
+    {
+     "id": "mig-animais-pegadas",
+     "nome": "Pegadas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Aves",
+   "subseccao_id": "animais-aves",
+   "fichas": [
+    {
+     "id": "mig-animais-aves",
+     "nome": "Aves",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Cobras",
+   "subseccao_id": "animais-cobras",
+   "fichas": [
+    {
+     "id": "mig-animais-cobras",
+     "nome": "Cobras",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Escorpiões e aranhas",
+   "subseccao_id": "animais-aranhas",
+   "fichas": [
+    {
+     "id": "mig-animais-aranhas",
+     "nome": "Escorpiões e aranhas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Vespas e abelhas",
+   "subseccao_id": "animais-vespas",
+   "fichas": [
+    {
+     "id": "mig-animais-vespas",
+     "nome": "Vespas e abelhas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Primeiros passos em picada",
+   "subseccao_id": "animais-picada",
+   "fichas": [
+    {
+     "id": "mig-animais-picada",
+     "nome": "Primeiros passos em picada",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Rastos de javali",
+   "subseccao_id": "animais-javali",
+   "fichas": [
+    {
+     "id": "mig-animais-javali",
+     "nome": "Rastos de javali",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Rastos de veado",
+   "subseccao_id": "animais-veado",
+   "fichas": [
+    {
+     "id": "mig-animais-veado",
+     "nome": "Rastos de veado",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Sinais de lobo",
+   "subseccao_id": "animais-lobo",
+   "fichas": [
+    {
+     "id": "mig-animais-lobo",
+     "nome": "Sinais de lobo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Rastos de raposa",
+   "subseccao_id": "animais-raposa",
+   "fichas": [
+    {
+     "id": "mig-animais-raposa",
+     "nome": "Rastos de raposa",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Lagartos",
+   "subseccao_id": "animais-lagartos",
+   "fichas": [
+    {
+     "id": "mig-animais-lagartos",
+     "nome": "Lagartos",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Cobras não venenosas",
+   "subseccao_id": "animais-cobra-inofensiva",
+   "fichas": [
+    {
+     "id": "mig-animais-cobra-inofensiva",
+     "nome": "Cobras não venenosas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Escorpiões",
+   "subseccao_id": "animais-escorpiao",
+   "fichas": [
+    {
+     "id": "mig-animais-escorpiao",
+     "nome": "Escorpiões",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Aranhas venenosas",
+   "subseccao_id": "animais-aranhas-venenosas",
+   "fichas": [
+    {
+     "id": "mig-animais-aranhas-venenosas",
+     "nome": "Aranhas venenosas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Carraças",
+   "subseccao_id": "animais-carracas",
+   "fichas": [
+    {
+     "id": "mig-animais-carracas",
+     "nome": "Carraças",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Medusas e águas-vivas",
+   "subseccao_id": "animais-medusas",
+   "fichas": [
+    {
+     "id": "mig-animais-medusas",
+     "nome": "Medusas e águas-vivas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Ratos e roedores",
+   "subseccao_id": "animais-ratos",
+   "fichas": [
+    {
+     "id": "mig-animais-ratos",
+     "nome": "Ratos e roedores",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Morcegos",
+   "subseccao_id": "animais-morcegos",
+   "fichas": [
+    {
+     "id": "mig-animais-morcegos",
+     "nome": "Morcegos",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Cães desconhecidos",
+   "subseccao_id": "animais-caes",
+   "fichas": [
+    {
+     "id": "mig-animais-caes",
+     "nome": "Cães desconhecidos",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Mosquitos e doenças",
+   "subseccao_id": "animais-mosquitos",
+   "fichas": [
+    {
+     "id": "mig-animais-mosquitos",
+     "nome": "Mosquitos e doenças",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Fauna: reconhecer e conviver",
+   "subseccao_id": "animais-fauna",
+   "fichas": [
+    {
+     "id": "fau-raposa",
+     "nome": "Raposa-vermelha",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fau-texugo",
+     "nome": "Texugo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fau-ourico",
+     "nome": "Ouriço-cacheiro",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fau-morcego",
+     "nome": "Morcego-comum",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fau-cegonha",
+     "nome": "Cegonha-branca",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fau-lince",
+     "nome": "Lince-ibérico",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fau-escorpiao",
+     "nome": "Escorpião-amarelo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fau-vibora",
+     "nome": "Víbora-cornuda",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Armadilhas e pesca sem cana",
+   "subseccao_id": "animais-armadilhas",
+   "fichas": [
+    {
+     "id": "arm-laco",
+     "nome": "Laço de arame",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "pesca-sem-cana",
+     "nome": "Pesca sem cana",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Caça, pele, conservação e preparo",
+   "subseccao_id": "animais-caca",
+   "fichas": [
+    {
+     "id": "cac-coelho",
+     "nome": "Coelho-bravo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "cac-lebre",
+     "nome": "Lebre",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "cac-perdiz",
+     "nome": "Perdiz",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "cac-codorniz",
+     "nome": "Codorniz",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "cac-pombo-bravo",
+     "nome": "Pombo-torcaz",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "cac-pato-bravo",
+     "nome": "Pato-bravo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "cac-javali",
+     "nome": "Javali",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "cac-corco",
+     "nome": "Corço",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "cac-caracol",
+     "nome": "Caracol-comestível",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Animais",
+   "categoria_id": "animais",
+   "subseccao": "Flora e fauna",
+   "subseccao_id": "animais-flora-fauna",
+   "fichas": [
+    {
+     "id": "sobreiro",
+     "nome": "Sobreiro",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "azinheira",
+     "nome": "Azinheira",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "pinheiro-bravo",
+     "nome": "Pinheiro-bravo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "eucalipto",
+     "nome": "Eucalipto",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "castanheiro",
+     "nome": "Castanheiro",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "oliveira",
+     "nome": "Oliveira",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "urze",
+     "nome": "Urze",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "papoila",
+     "nome": "Papoila",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "lobo-iberico",
+     "nome": "Lobo-ibérico",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "cabra-montes",
+     "nome": "Cabra-montês",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "leao",
+     "nome": "Leão",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "elefante-africano",
+     "nome": "Elefante-africano",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "girafa",
+     "nome": "Girafa",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "tigre",
+     "nome": "Tigre",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "panda-gigante",
+     "nome": "Panda-gigante",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "ornitorrinco",
+     "nome": "Ornitorrinco",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Hemorragia",
+   "subseccao_id": "socorros-hemorragia",
+   "fichas": [
+    {
+     "id": "mig-socorros-hemorragia",
+     "nome": "Hemorragia",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "guia-torniquete",
+     "nome": "Aplicar um torniquete",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "guia-corte",
+     "nome": "Tratar um corte ou ferida",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Queimadura",
+   "subseccao_id": "socorros-queimadura",
+   "fichas": [
+    {
+     "id": "mig-socorros-queimadura",
+     "nome": "Queimadura",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "guia-queimadura",
+     "nome": "Tratar uma queimadura",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Fratura suspeita",
+   "subseccao_id": "socorros-fratura",
+   "fichas": [
+    {
+     "id": "mig-socorros-fratura",
+     "nome": "Fratura suspeita",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "guia-fratura",
+     "nome": "Imobilizar uma fratura",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Entorse",
+   "subseccao_id": "socorros-entorse",
+   "fichas": [
+    {
+     "id": "mig-socorros-entorse",
+     "nome": "Entorse",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Luxação",
+   "subseccao_id": "socorros-luxacao",
+   "fichas": [
+    {
+     "id": "mig-socorros-luxacao",
+     "nome": "Luxação",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Desmaio",
+   "subseccao_id": "socorros-desmaio",
+   "fichas": [
+    {
+     "id": "mig-socorros-desmaio",
+     "nome": "Desmaio",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Convulsão",
+   "subseccao_id": "socorros-convulsao",
+   "fichas": [
+    {
+     "id": "mig-socorros-convulsao",
+     "nome": "Convulsão",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Engasgo",
+   "subseccao_id": "socorros-engasgo",
+   "fichas": [
+    {
+     "id": "mig-socorros-engasgo",
+     "nome": "Engasgo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Afogamento",
+   "subseccao_id": "socorros-afogamento",
+   "fichas": [
+    {
+     "id": "mig-socorros-afogamento",
+     "nome": "Afogamento",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "RCP",
+   "subseccao_id": "socorros-rcp",
+   "fichas": [
+    {
+     "id": "mig-socorros-rcp",
+     "nome": "RCP",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "guia-rcp",
+     "nome": "Reanimação (RCP) em adultos",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Reação alérgica grave",
+   "subseccao_id": "socorros-alergia",
+   "fichas": [
+    {
+     "id": "mig-socorros-alergia",
+     "nome": "Reação alérgica grave",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Corpo estranho no olho",
+   "subseccao_id": "socorros-olho",
+   "fichas": [
+    {
+     "id": "mig-socorros-olho",
+     "nome": "Corpo estranho no olho",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Ferimento na cabeça",
+   "subseccao_id": "socorros-cabeca",
+   "fichas": [
+    {
+     "id": "mig-socorros-cabeca",
+     "nome": "Ferimento na cabeça",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Congelamento",
+   "subseccao_id": "socorros-congelamento",
+   "fichas": [
+    {
+     "id": "mig-socorros-congelamento",
+     "nome": "Congelamento",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Intoxicação alimentar",
+   "subseccao_id": "socorros-intoxicacao",
+   "fichas": [
+    {
+     "id": "mig-socorros-intoxicacao",
+     "nome": "Intoxicação alimentar",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Hipoglicemia",
+   "subseccao_id": "socorros-hipoglicemia",
+   "fichas": [
+    {
+     "id": "mig-socorros-hipoglicemia",
+     "nome": "Hipoglicemia",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Dor no peito",
+   "subseccao_id": "socorros-peito",
+   "fichas": [
+    {
+     "id": "mig-socorros-peito",
+     "nome": "Dor no peito",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Medicina sem médico",
+   "subseccao_id": "socorros-medicina",
+   "fichas": [
+    {
+     "id": "med-febre",
+     "nome": "Febre",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "med-diarreia",
+     "nome": "Diarreia e soro caseiro",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "med-entorse",
+     "nome": "Entorse",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Primeiros socorros",
+   "categoria_id": "socorros",
+   "subseccao": "Calor e frio extremos",
+   "subseccao_id": "socorros-calor-frio",
+   "fichas": [
+    {
+     "id": "soc-insolacao",
+     "nome": "Insolação e golpe de calor",
+     "ok": true,
+     "estado": "por_verificar"
+    },
+    {
+     "id": "soc-hipotermia",
+     "nome": "Hipotermia",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Tempestade e trovoada",
+   "subseccao_id": "clima-trovoada",
+   "fichas": [
+    {
+     "id": "mig-clima-trovoada",
+     "nome": "Tempestade e trovoada",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Raio",
+   "subseccao_id": "clima-raio",
+   "fichas": [
+    {
+     "id": "mig-clima-raio",
+     "nome": "Raio",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Vento forte",
+   "subseccao_id": "clima-vento",
+   "fichas": [
+    {
+     "id": "mig-clima-vento",
+     "nome": "Vento forte",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Cheias e enxurradas",
+   "subseccao_id": "clima-cheias",
+   "fichas": [
+    {
+     "id": "mig-clima-cheias",
+     "nome": "Cheias e enxurradas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Neve e frio intenso",
+   "subseccao_id": "clima-neve",
+   "fichas": [
+    {
+     "id": "mig-clima-neve",
+     "nome": "Neve e frio intenso",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Avalanche",
+   "subseccao_id": "clima-avalanche",
+   "fichas": [
+    {
+     "id": "mig-clima-avalanche",
+     "nome": "Avalanche",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Nevoeiro",
+   "subseccao_id": "clima-nevoeiro",
+   "fichas": [
+    {
+     "id": "mig-clima-nevoeiro",
+     "nome": "Nevoeiro",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Sismo",
+   "subseccao_id": "clima-sismo",
+   "fichas": [
+    {
+     "id": "mig-clima-sismo",
+     "nome": "Sismo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Incêndio florestal",
+   "subseccao_id": "clima-incendio",
+   "fichas": [
+    {
+     "id": "mig-clima-incendio",
+     "nome": "Incêndio florestal",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Geada",
+   "subseccao_id": "clima-geada",
+   "fichas": [
+    {
+     "id": "mig-clima-geada",
+     "nome": "Geada",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Avisos meteorológicos",
+   "subseccao_id": "clima-avisos",
+   "fichas": [
+    {
+     "id": "mig-clima-avisos",
+     "nome": "Avisos meteorológicos",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Mar e ondas",
+   "subseccao_id": "clima-mare",
+   "fichas": [
+    {
+     "id": "mig-clima-mare",
+     "nome": "Mar e ondas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Cenários de emergência",
+   "subseccao_id": "clima-cenarios",
+   "fichas": [
+    {
+     "id": "cenario-sismo",
+     "nome": "Sismo: o que fazer",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "cenario-cheia",
+     "nome": "Cheia ou enxurrada: o que fazer",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Clima e tempo",
+   "categoria_id": "clima",
+   "subseccao": "Incêndio: passos e fuga",
+   "subseccao_id": "clima-incendio-cenario",
+   "fichas": [
+    {
+     "id": "cenario-incendio",
+     "nome": "Incêndio florestal: o que fazer",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Aloé",
+   "subseccao_id": "plantas-aloe",
+   "fichas": [
+    {
+     "id": "mig-plantas-aloe",
+     "nome": "Aloé",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Camomila",
+   "subseccao_id": "plantas-camomila",
+   "fichas": [
+    {
+     "id": "mig-plantas-camomila",
+     "nome": "Camomila",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Eucalipto",
+   "subseccao_id": "plantas-eucalipto",
+   "fichas": [
+    {
+     "id": "mig-plantas-eucalipto",
+     "nome": "Eucalipto",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Hera",
+   "subseccao_id": "plantas-hera",
+   "fichas": [
+    {
+     "id": "mig-plantas-hera",
+     "nome": "Hera",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Mamona",
+   "subseccao_id": "plantas-mamona",
+   "fichas": [
+    {
+     "id": "mig-plantas-mamona",
+     "nome": "Mamona",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Erva-cidreira",
+   "subseccao_id": "plantas-cidreira",
+   "fichas": [
+    {
+     "id": "mig-plantas-cidreira",
+     "nome": "Erva-cidreira",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Musgo e líquenes",
+   "subseccao_id": "plantas-musgo",
+   "fichas": [
+    {
+     "id": "mig-plantas-musgo",
+     "nome": "Musgo e líquenes",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Salgueiro",
+   "subseccao_id": "plantas-salgueiro",
+   "fichas": [
+    {
+     "id": "mig-plantas-salgueiro",
+     "nome": "Salgueiro",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Silva e espinhos",
+   "subseccao_id": "plantas-silva",
+   "fichas": [
+    {
+     "id": "mig-plantas-silva",
+     "nome": "Silva e espinhos",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Plantas leitosas",
+   "subseccao_id": "plantas-leitosas",
+   "fichas": [
+    {
+     "id": "mig-plantas-leitosas",
+     "nome": "Plantas leitosas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Pinheiro",
+   "subseccao_id": "plantas-pinheiro",
+   "fichas": [
+    {
+     "id": "mig-plantas-pinheiro",
+     "nome": "Pinheiro",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Plantas comestíveis",
+   "subseccao_id": "plantas-comestiveis",
+   "fichas": [
+    {
+     "id": "planta-urtiga",
+     "nome": "Urtiga",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "planta-dente-leao",
+     "nome": "Dente-de-leão",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "planta-cuidados",
+     "nome": "Plantas com sósias perigosas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Cultivo e sementes",
+   "subseccao_id": "plantas-cultivo",
+   "fichas": [
+    {
+     "id": "compostagem",
+     "nome": "Compostagem",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "sementes-guardar",
+     "nome": "Guardar sementes",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Plantas",
+   "categoria_id": "plantas",
+   "subseccao": "Conservar ervas",
+   "subseccao_id": "plantas-conservar",
+   "fichas": [
+    {
+     "id": "ervas-secar",
+     "nome": "Secar ervas",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Frutas",
+   "categoria_id": "frutas",
+   "subseccao": "Todas as frutas",
+   "subseccao_id": "frutas-lista",
+   "fichas": [
+    {
+     "id": "laranja",
+     "nome": "Laranja",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "banana",
+     "nome": "Banana",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "melancia",
+     "nome": "Melancia",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "limao",
+     "nome": "Limão",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "morango",
+     "nome": "Morango",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "maca",
+     "nome": "Maçã",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "figo",
+     "nome": "Figo",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "medronho",
+     "nome": "Medronho",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fru-pera",
+     "nome": "Pera",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fru-pessego",
+     "nome": "Pêssego",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fru-ameixa",
+     "nome": "Ameixa",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fru-cereja",
+     "nome": "Cereja",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fru-amora",
+     "nome": "Amora-silvestre",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fru-roma",
+     "nome": "Romã",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fru-nespera",
+     "nome": "Nêspera",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "fru-uva",
+     "nome": "Uva",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Informática",
+   "categoria_id": "informatica",
+   "subseccao": "Programar sem instalar nada",
+   "subseccao_id": "informatica-basico",
+   "fichas": [
+    {
+     "id": "inf-verificar",
+     "nome": "Ver o que já existe na máquina",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "inf-navegador",
+     "nome": "Programar no navegador (HTML e JavaScript)",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "inf-shell",
+     "nome": "Scripts de shell (Linux e macOS)",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "inf-batch",
+     "nome": "Ficheiros .bat (Windows, incluindo versões antigas)",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "inf-powershell",
+     "nome": "PowerShell (Windows 7 em diante)",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "inf-planilha",
+     "nome": "Planilha como programa simples",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "inf-documentacao",
+     "nome": "Ajuda sem internet",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "inf-antigos",
+     "nome": "Sistemas antigos (MS-DOS, Windows 95 e 98)",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "inf-guardar",
+     "nome": "Guardar e transferir sem perder o trabalho",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Energia",
+   "categoria_id": "energia",
+   "subseccao": "O básico",
+   "subseccao_id": "energia-basico",
+   "fichas": [
+    {
+     "id": "en-basico",
+     "nome": "O básico da eletricidade",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Energia",
+   "categoria_id": "energia",
+   "subseccao": "Produzir",
+   "subseccao_id": "energia-produzir",
+   "fichas": [
+    {
+     "id": "en-solar",
+     "nome": "Painel solar",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "en-dinamo",
+     "nome": "Dínamo e gerador de bicicleta",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "en-combustao",
+     "nome": "Geradores a combustível",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Energia",
+   "categoria_id": "energia",
+   "subseccao": "Armazenar",
+   "subseccao_id": "energia-armazenar",
+   "fichas": [
+    {
+     "id": "en-baterias",
+     "nome": "Baterias: guardar energia",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "en-pilhas-guardar",
+     "nome": "Pilhas: escolher e guardar",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Energia",
+   "categoria_id": "energia",
+   "subseccao": "Usar",
+   "subseccao_id": "energia-usar",
+   "fichas": [
+    {
+     "id": "en-inversor",
+     "nome": "Inversor: de 12 V para 230 V",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "en-carregar",
+     "nome": "Carregar telemóvel e rádio",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  },
+  {
+   "categoria": "Energia",
+   "categoria_id": "energia",
+   "subseccao": "Segurança elétrica",
+   "subseccao_id": "energia-seguranca",
+   "fichas": [
+    {
+     "id": "en-seguranca",
+     "nome": "Segurança elétrica",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    },
+    {
+     "id": "en-choque",
+     "nome": "Choque elétrico: o que fazer",
+     "ok": true,
+     "estado": "sem registo de verificação"
+    }
+   ],
+   "tem_html": true
+  }
+ ],
+ "versao_artefato": 157
+}

@@ -1,0 +1,17 @@
+[
+ "icons/apple-touch-icon.png",
+ "icons/favicon-64.png",
+ "icons/icon-192.png",
+ "icons/icon-512.png",
+ "icons/icon-maskable-512.png",
+ "manifest.json",
+ "sw.js",
+ "vendor/mapa/estilo-claro-pt.json",
+ "vendor/mapa/glifos.json",
+ "vendor/mapa/manifesto.json",
+ "vendor/maplibre/LICENSE.txt",
+ "vendor/maplibre/maplibre-gl-worker.js",
+ "vendor/maplibre/maplibre-gl.css",
+ "vendor/maplibre/maplibre-gl.js",
+ "vendor/pmtiles/pmtiles.js"
+]
